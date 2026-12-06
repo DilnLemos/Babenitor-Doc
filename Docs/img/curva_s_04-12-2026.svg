@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" font-family="Arial, sans-serif" font-size="12">
+<rect width="800" height="490" fill="#ffffff"/>
+<text x="400" y="22" text-anchor="middle" font-size="15" font-weight="bold">Babenitor – Curva S (cortes 10/11, 17/11, 24/11, 01/12 y 04/12/2026)</text>
+<line x1="70" y1="375.0" x2="770" y2="375.0" stroke="#e5e5e5"/>
+<text x="62" y="379.0" text-anchor="end">0</text>
+<line x1="70" y1="341.5" x2="770" y2="341.5" stroke="#e5e5e5"/>
+<text x="62" y="345.5" text-anchor="end">50</text>
+<line x1="70" y1="308.0" x2="770" y2="308.0" stroke="#e5e5e5"/>
+<text x="62" y="312.0" text-anchor="end">100</text>
+<line x1="70" y1="274.5" x2="770" y2="274.5" stroke="#e5e5e5"/>
+<text x="62" y="278.5" text-anchor="end">150</text>
+<line x1="70" y1="241.0" x2="770" y2="241.0" stroke="#e5e5e5"/>
+<text x="62" y="245.0" text-anchor="end">200</text>
+<line x1="70" y1="207.5" x2="770" y2="207.5" stroke="#e5e5e5"/>
+<text x="62" y="211.5" text-anchor="end">250</text>
+<line x1="70" y1="174.0" x2="770" y2="174.0" stroke="#e5e5e5"/>
+<text x="62" y="178.0" text-anchor="end">300</text>
+<line x1="70" y1="140.5" x2="770" y2="140.5" stroke="#e5e5e5"/>
+<text x="62" y="144.5" text-anchor="end">350</text>
+<line x1="70" y1="107.0" x2="770" y2="107.0" stroke="#e5e5e5"/>
+<text x="62" y="111.0" text-anchor="end">400</text>
+<line x1="70" y1="73.5" x2="770" y2="73.5" stroke="#e5e5e5"/>
+<text x="62" y="77.5" text-anchor="end">450</text>
+<line x1="70" y1="40.0" x2="770" y2="40.0" stroke="#e5e5e5"/>
+<text x="62" y="44.0" text-anchor="end">500</text>
+<text x="70.0" y="393" text-anchor="middle">19/10</text>
+<text x="172.9" y="393" text-anchor="middle">23/10</text>
+<text x="275.9" y="393" text-anchor="middle">30/10</text>
+<text x="358.2" y="393" text-anchor="middle">06/11</text>
+<text x="461.2" y="393" text-anchor="middle">13/11</text>
+<text x="543.5" y="393" text-anchor="middle">20/11</text>
+<text x="646.5" y="393" text-anchor="middle">27/11</text>
+<text x="770.0" y="393" text-anchor="middle">07/12</text>
+<text x="420.0" y="411" text-anchor="middle">días hábiles (sin festivos del 02/11 y 16/11)</text>
+<text x="18" y="207.5" transform="rotate(-90 18 207.5)" text-anchor="middle">horas acumuladas</text>
+<line x1="70" y1="119.1" x2="770" y2="119.1" stroke="#999" stroke-dasharray="2,3"/>
+<text x="76" y="114.1" fill="#666">BAC de la red = 382 h</text>
+<line x1="399.4" y1="40" x2="399.4" y2="375" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="481.8" y1="40" x2="481.8" y2="375" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="584.7" y1="40" x2="584.7" y2="375" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="687.6" y1="40" x2="687.6" y2="375" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="749.4" y1="40" x2="749.4" y2="375" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="770.0" y1="40" x2="770.0" y2="375" stroke="#b00" stroke-dasharray="4,3"/>
+<text x="766.0" y="368" text-anchor="end" fill="#b00">acta 07/12</text>
+<polyline points="70.0,375.0 90.6,371.0 111.2,371.0 131.8,360.3 152.4,341.5 172.9,334.1 193.5,331.5 214.1,327.4 234.7,319.4 255.3,306.0 275.9,296.6 296.5,296.6 317.1,288.6 337.6,265.8 358.2,253.7 378.8,253.7 399.4,229.6 420.0,229.6 440.6,204.1 461.2,194.8 481.8,182.7 502.4,170.7 522.9,160.0 543.5,149.9 564.1,145.9 584.7,140.5 605.3,132.4 625.9,127.1 646.5,119.1" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polyline points="646.5,119.1 770.0,119.1" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polyline points="70.0,375.0 399.4,317.4 481.8,240.3 584.7,240.3 687.6,240.3 749.4,240.3" fill="none" stroke="#2a9d3c" stroke-width="2.5"/>
+<polyline points="70.0,375.0 399.4,276.5 481.8,220.9 584.7,153.9 687.6,86.9 749.4,46.7" fill="none" stroke="#d9822b" stroke-width="2.5"/>
+<circle cx="399.4" cy="229.6" r="4" fill="#1f5fbf"/>
+<circle cx="399.4" cy="276.5" r="4" fill="#d9822b"/>
+<circle cx="399.4" cy="317.4" r="4" fill="#2a9d3c"/>
+<text x="394.4" y="333.4" text-anchor="end" fill="#2a9d3c" font-weight="bold" font-size="11">86</text>
+<text x="394.4" y="269.5" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">147</text>
+<text x="394.4" y="222.6" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">217</text>
+<circle cx="481.8" cy="182.7" r="4" fill="#1f5fbf"/>
+<circle cx="481.8" cy="220.9" r="4" fill="#d9822b"/>
+<circle cx="481.8" cy="240.3" r="4" fill="#2a9d3c"/>
+<text x="476.8" y="256.3" text-anchor="end" fill="#2a9d3c" font-weight="bold" font-size="11">201</text>
+<text x="476.8" y="213.9" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">230</text>
+<text x="476.8" y="175.7" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">287</text>
+<circle cx="584.7" cy="140.5" r="4" fill="#1f5fbf"/>
+<circle cx="584.7" cy="153.9" r="4" fill="#d9822b"/>
+<circle cx="584.7" cy="240.3" r="4" fill="#2a9d3c"/>
+<text x="579.7" y="256.3" text-anchor="end" fill="#2a9d3c" font-weight="bold" font-size="11">201</text>
+<text x="579.7" y="146.9" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">330</text>
+<text x="579.7" y="133.5" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">350</text>
+<circle cx="687.6" cy="119.1" r="4" fill="#1f5fbf"/>
+<circle cx="687.6" cy="86.9" r="4" fill="#d9822b"/>
+<circle cx="687.6" cy="240.3" r="4" fill="#2a9d3c"/>
+<text x="682.6" y="256.3" text-anchor="end" fill="#2a9d3c" font-weight="bold" font-size="11">201</text>
+<text x="682.6" y="79.9" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">430</text>
+<text x="682.6" y="112.1" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">382</text>
+<circle cx="749.4" cy="119.1" r="4" fill="#1f5fbf"/>
+<circle cx="749.4" cy="46.7" r="4" fill="#d9822b"/>
+<circle cx="749.4" cy="240.3" r="4" fill="#2a9d3c"/>
+<text x="744.4" y="256.3" text-anchor="end" fill="#2a9d3c" font-weight="bold" font-size="11">201</text>
+<text x="744.4" y="39.7" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">490</text>
+<text x="744.4" y="112.1" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">382</text>
+<line x1="70" y1="432" x2="92" y2="432" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray=""/>
+<text x="97" y="436" font-size="11">PV planificado (línea base v3)</text>
+<line x1="410" y1="432" x2="432" y2="432" stroke="#2a9d3c" stroke-width="2.5" stroke-dasharray=""/>
+<text x="437" y="436" font-size="11">EV ganado (todo o nada)</text>
+<line x1="70" y1="452" x2="92" y2="452" stroke="#d9822b" stroke-width="2.5" stroke-dasharray=""/>
+<text x="97" y="456" font-size="11">AC costo real (desde el 17/11 sin registro: 100 h por semana)</text>
+<line x1="410" y1="452" x2="432" y2="452" stroke="#c8ced6" stroke-width="2.5" stroke-dasharray="4,3"/>
+<text x="437" y="456" font-size="11">cortes</text>
+</svg>
