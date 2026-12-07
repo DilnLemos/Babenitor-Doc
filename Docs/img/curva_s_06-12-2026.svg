@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 590" font-family="Arial, sans-serif" font-size="12">
+<rect width="860" height="590" fill="#ffffff"/>
+<text x="420" y="22" text-anchor="middle" font-size="15" font-weight="bold">Babenitor – Curva S en pesos (cortes 10/11, 17/11, 24/11, 01/12 y 06/12/2026)</text>
+<line x1="70" y1="475.0" x2="770" y2="475.0" stroke="#e5e5e5"/>
+<text x="62" y="479.0" text-anchor="end">$0</text>
+<line x1="70" y1="412.9" x2="770" y2="412.9" stroke="#e5e5e5"/>
+<text x="62" y="416.9" text-anchor="end">$0,5 M</text>
+<line x1="70" y1="350.7" x2="770" y2="350.7" stroke="#e5e5e5"/>
+<text x="62" y="354.7" text-anchor="end">$1,0 M</text>
+<line x1="70" y1="288.6" x2="770" y2="288.6" stroke="#e5e5e5"/>
+<text x="62" y="292.6" text-anchor="end">$1,5 M</text>
+<line x1="70" y1="226.4" x2="770" y2="226.4" stroke="#e5e5e5"/>
+<text x="62" y="230.4" text-anchor="end">$2,0 M</text>
+<line x1="70" y1="164.3" x2="770" y2="164.3" stroke="#e5e5e5"/>
+<text x="62" y="168.3" text-anchor="end">$2,5 M</text>
+<line x1="70" y1="102.1" x2="770" y2="102.1" stroke="#e5e5e5"/>
+<text x="62" y="106.1" text-anchor="end">$3,0 M</text>
+<line x1="70" y1="40.0" x2="770" y2="40.0" stroke="#e5e5e5"/>
+<text x="62" y="44.0" text-anchor="end">$3,5 M</text>
+<text x="70" y="493" text-anchor="middle">19/10</text>
+<text x="172.9" y="493" text-anchor="middle">23/10</text>
+<text x="275.9" y="493" text-anchor="middle">30/10</text>
+<text x="358.2" y="493" text-anchor="middle">06/11</text>
+<text x="461.2" y="493" text-anchor="middle">13/11</text>
+<text x="543.5" y="493" text-anchor="middle">20/11</text>
+<text x="646.5" y="493" text-anchor="middle">27/11</text>
+<text x="770" y="493" text-anchor="middle">07/12</text>
+<text x="420" y="511" text-anchor="middle">días hábiles (sin festivos del 02/11 y 16/11)</text>
+<text x="14" y="257.5" transform="rotate(-90 14 257.5)" text-anchor="middle">pesos acumulados (1 h = $8.338)</text>
+<line x1="70" y1="79.1" x2="770" y2="79.1" stroke="#999" stroke-dasharray="2,3"/>
+<text x="76" y="74.1" fill="#666">BAC = $3.185.116 (382 h)</text>
+<line x1="399.4" y1="40" x2="399.4" y2="475" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="481.8" y1="40" x2="481.8" y2="475" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="584.7" y1="40" x2="584.7" y2="475" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="687.6" y1="40" x2="687.6" y2="475" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="759.7" y1="40" x2="759.7" y2="475" stroke="#c8ced6" stroke-dasharray="4,3"/>
+<line x1="770" y1="40" x2="770" y2="475" stroke="#b00" stroke-dasharray="4,3"/>
+<text x="766" y="468" text-anchor="end" fill="#b00">acta 07/12</text>
+<polyline points="70,475.0 90.6,468.8 111.2,468.8 131.8,452.2 152.4,423.2 172.9,411.8 193.5,407.6 214.1,401.4 234.7,389.0 255.3,368.3 275.9,353.8 296.5,353.8 317.1,341.3 337.6,306.1 358.2,287.4 378.8,287.4 399.4,250.1 420,250.1 440.6,210.7 461.2,196.2 481.8,177.6 502.4,158.9 522.9,142.3 543.5,126.8 564.1,120.6 584.7,112.3 605.3,99.9 625.9,91.6 646.5,79.1 770.0,79.1" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+<polyline points="70.0,475.0 399.4,385.9 481.8,266.7 584.7,212.8 687.6,142.3 759.7,104.0" fill="none" stroke="#2a9d3c" stroke-width="2.5"/>
+<polyline points="70.0,475.0 399.4,322.7 481.8,236.7 584.7,179.7 687.6,107.1 759.7,65.7" fill="none" stroke="#d9822b" stroke-width="2.5"/>
+<circle cx="399.4" cy="250.1" r="4" fill="#1f5fbf"/>
+<circle cx="399.4" cy="322.7" r="4" fill="#d9822b"/>
+<circle cx="399.4" cy="385.9" r="4" fill="#2a9d3c"/>
+<text x="405.4" y="401.9" text-anchor="start" fill="#2a9d3c" font-weight="bold" font-size="11">$0,72 M</text>
+<text x="406.4" y="336.7" text-anchor="start" fill="#d9822b" font-weight="bold" font-size="11">$1,23 M</text>
+<text x="393.4" y="243.1" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">$1,81 M</text>
+<circle cx="481.8" cy="177.6" r="4" fill="#1f5fbf"/>
+<circle cx="481.8" cy="236.7" r="4" fill="#d9822b"/>
+<circle cx="481.8" cy="266.7" r="4" fill="#2a9d3c"/>
+<text x="487.8" y="282.7" text-anchor="start" fill="#2a9d3c" font-weight="bold" font-size="11">$1,68 M</text>
+<text x="474.8" y="230.7" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">$1,92 M</text>
+<text x="475.8" y="170.6" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">$2,39 M</text>
+<circle cx="584.7" cy="112.3" r="4" fill="#1f5fbf"/>
+<circle cx="584.7" cy="179.7" r="4" fill="#d9822b"/>
+<circle cx="584.7" cy="212.8" r="4" fill="#2a9d3c"/>
+<text x="590.7" y="228.8" text-anchor="start" fill="#2a9d3c" font-weight="bold" font-size="11">$2,11 M</text>
+<text x="577.7" y="173.7" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">$2,38 M</text>
+<text x="578.7" y="105.3" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">$2,92 M</text>
+<circle cx="687.6" cy="79.1" r="4" fill="#1f5fbf"/>
+<circle cx="687.6" cy="107.1" r="4" fill="#d9822b"/>
+<circle cx="687.6" cy="142.3" r="4" fill="#2a9d3c"/>
+<text x="693.6" y="158.3" text-anchor="start" fill="#2a9d3c" font-weight="bold" font-size="11">$2,68 M</text>
+<text x="680.6" y="101.1" text-anchor="end" fill="#d9822b" font-weight="bold" font-size="11">$2,96 M</text>
+<text x="681.6" y="72.1" text-anchor="end" fill="#1f5fbf" font-weight="bold" font-size="11">$3,19 M</text>
+<circle cx="759.7" cy="79.1" r="4" fill="#1f5fbf"/>
+<circle cx="759.7" cy="65.7" r="4" fill="#d9822b"/>
+<circle cx="759.7" cy="104.0" r="4" fill="#2a9d3c"/>
+<text x="767.7" y="65.7" text-anchor="start" fill="#d9822b" font-weight="bold" font-size="11">$3,29 M</text>
+<text x="767.7" y="85.1" text-anchor="start" fill="#1f5fbf" font-weight="bold" font-size="11">$3,19 M</text>
+<text x="767.7" y="110.0" text-anchor="start" fill="#2a9d3c" font-weight="bold" font-size="11">$2,99 M</text>
+<line x1="70" y1="535" x2="92" y2="535" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray=""/>
+<text x="97" y="539" font-size="11">PV: lo que se planeó gastar (línea base v3)</text>
+<line x1="430" y1="535" x2="452" y2="535" stroke="#2a9d3c" stroke-width="2.5" stroke-dasharray=""/>
+<text x="457" y="539" font-size="11">EV: lo que vale el trabajo terminado (todo o nada)</text>
+<line x1="70" y1="557" x2="92" y2="557" stroke="#d9822b" stroke-width="2.5" stroke-dasharray=""/>
+<text x="97" y="561" font-size="11">AC: lo que realmente se gastó</text>
+<line x1="430" y1="557" x2="452" y2="557" stroke="#c8ced6" stroke-width="2.5" stroke-dasharray="4,3"/>
+<text x="457" y="561" font-size="11">cortes</text>
+</svg>
